@@ -38,7 +38,7 @@ I combine industrial experience with modern data engineering, statistical analys
 | Showcase | Project | Status |
 |---|---|---|
 | 01 | Manufacturing Performance Analytics & Equipment Reliability | Completed |
-| 02 | Industrial Big Data Analytics | Planned |
+| 02 | Machine-Learning Forecasting & Industrial AI Copilot | Completed |
 | 03 | Machine Learning for Smart Manufacturing | Planned |
 | 04 | AI-driven Process Optimization | Planned |
 
